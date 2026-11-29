@@ -1,5 +1,5 @@
 # Bangkok Airbnb Market Analysis
-🔗 [Open in Google Colab](https://colab.research.google.com/drive/1XrQXZ17gkP0paXdjSU6mUgvfhU0pBMaI?usp=sharing)
+ [Open in Google Colab](https://colab.research.google.com/drive/1XrQXZ17gkP0paXdjSU6mUgvfhU0pBMaI?usp=sharing)
 
 Exploratory data analysis of Bangkok's Airbnb market, investigating what actually drives listing prices — using real, messy data pulled directly from Inside Airbnb (not a pre-cleaned Kaggle dataset).
 
@@ -30,11 +30,11 @@ Followed a hypothesis-driven process rather than plotting randomly:
 
 | Hypothesis | Result |
 |---|---|
-| Listing size (bedrooms/bathrooms) drives price | ❌ Rejected — correlation ~0.08 (negligible) |
-| Room type matters more than location | ✅ Supported — room type price spread (std 674) exceeds neighbourhood spread (std 414) |
-| Having reviews affects price | ❌ Rejected — median prices nearly identical (฿1580 vs ฿1601) |
-| Superhost status affects price | ✅ Supported — ~10% price premium (฿1686 vs ฿1532) |
-| Multi-listing/professional hosts price differently | ❌ Rejected — nearly identical medians |
+| Listing size (bedrooms/bathrooms) drives price | Rejected — correlation ~0.08 (negligible) |
+| Room type matters more than location | Supported — room type price spread (std 674) exceeds neighbourhood spread (std 414) |
+| Having reviews affects price | Rejected — median prices nearly identical (฿1580 vs ฿1601) |
+| Superhost status affects price | Supported — ~10% price premium (฿1686 vs ฿1532) |
+| Multi-listing/professional hosts price differently | Rejected — nearly identical medians |
 
 3. **Analyzed seasonality** using 693K individual reviews — found a clear tourism-driven pattern (see below)
 

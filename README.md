@@ -1,4 +1,5 @@
 # Bangkok Airbnb Market Analysis
+🔗 [Open in Google Colab](https://colab.research.google.com/drive/1XrQXZ17gkP0paXdjSU6mUgvfhU0pBMaI?usp=sharing)
 
 Exploratory data analysis of Bangkok's Airbnb market, investigating what actually drives listing prices — using real, messy data pulled directly from Inside Airbnb (not a pre-cleaned Kaggle dataset).
 
